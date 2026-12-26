@@ -9,6 +9,9 @@
   ],
   "icon": "icon.svg",
   "color": "#2f6f5e",
+  "fonts": {
+    "text": "atkinson"
+  },
   "exclude": [
     "README.md",
     "CHANGELOG.md",
