@@ -1,0 +1,15 @@
+﻿File,Key,English,Translation,Suggestion,Note for translators
+lang/fr.json,_draft,"DRAFT: no fluent speaker has checked this language yet. Please read every row, and write a better wording under Suggestion where one is needed.",No fluent speaker has checked this yet.,,About the whole spreadsheet: nothing to translate in this row.
+lang/fr.json,title,My game,Mon jeu,,
+lang/fr.json,description,Solve sums to open the next level. Your level is saved.,Résous des additions pour ouvrir le niveau suivant. Ton niveau est enregistré.,,
+lang/fr.json,level,Level {n} of {total},Niveau {n} sur {total},,
+lang/fr.json,question,What is {a} + {b}?,Combien font {a} + {b} ?,,
+lang/fr.json,right,Right! Level {n} is open.,Bravo ! Le niveau {n} est ouvert.,,
+lang/fr.json,wrong,Not quite. Try again.,Pas tout à fait. Essaie encore.,,
+lang/fr.json,all_done,You finished every level.,Tu as fini tous les niveaux.,,
+lang/fr.json,start_over,Start over,Recommencer,,
+lang/fr.json,saved_where,Saved: {where},Enregistré : {where},,
+lang/fr.json,where_account,your account,ton compte,,
+lang/fr.json,where_journal,the Journal,le Journal,,
+lang/fr.json,where_browser,this browser,ce navigateur,,
+lang/fr.json,_names [Journal],Journal,,,"Agreed name (In the game): write the name people use for it in this language, the same each time. For a key: what's printed on it when it has words, or else the name manuals use. Leave it as it is when it's the same as in English."
